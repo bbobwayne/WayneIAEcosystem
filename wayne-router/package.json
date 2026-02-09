@@ -1,0 +1,45 @@
+{
+  "name": "@wayneia/router",
+  "version": "0.1.0",
+  "description": "Model-agnostic routing intelligence for AI agents — route tasks to the cheapest sufficient model",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "ai",
+    "routing",
+    "agent",
+    "llm",
+    "model-agnostic",
+    "cost-optimization",
+    "anthropic",
+    "openai",
+    "gemini",
+    "claude",
+    "gpt",
+    "autonomous-agents"
+  ],
+  "author": "WayneIA LLC (bbobwayne)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bbobwayne/WayneIAEcosystem",
+    "directory": "wayne-router"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.11"
+  }
+}
